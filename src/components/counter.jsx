@@ -6,17 +6,19 @@ export const Counter = () => {
 
     // Increment Logic
     const increment = ()=>{
-        return setCount(count + 1)
+        setCount(count + 1)
     }
 
     // Decrement Logic
     const decrement = () =>{
-        return setCount(count - 1)
+        if(count>0){
+            setCount(count - 1)
+        }
     }
 
     // Reset Logic
     const reset = () =>{
-        return setCount(0)
+        setCount(0)
     }
 
     return (
